@@ -1,4 +1,4 @@
-# Mobile Application Security: Static Analysis, MobSF, and the OWASP Mobile Top 10
+# Mobile Application Security: Static Analysis, MobSF and the OWASP Mobile Top 10
 
 Mobile applications have become a major part of everyday digital infrastructure. Banking, communication, employee portals, authentication, shopping, and even healthcare services now routinely operate through Mobile apps.
 
